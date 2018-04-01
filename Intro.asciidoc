@@ -1,6 +1,5 @@
-Welcome to the zyx-kit wiki!
-
 Custom Commands:
+
 x - basic x
 
 xx - x with more details
