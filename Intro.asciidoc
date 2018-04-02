@@ -12,7 +12,7 @@ xx -
 	sample syntax:	xx google.com
 
 xxx -
-	will do what I have been doing for 2 year, and output the raw result without any "filtering".
+	will do what I have been doing for 2 years, and output the raw result without any "filtering".
 	
 	sample syntax:	xxx google.com
 
