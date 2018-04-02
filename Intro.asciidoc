@@ -1,21 +1,42 @@
 Custom Commands:
 
-x - basic x
+x -
+	Will do "whois" and "dig" on the domain and will filter & extract the registrar, name servers, status, expiration date (If present), and A and MX records from the current active name servers. 
+	
+	
+	sample syntax:	x google.com
+	
+xx -
+	Pretty much the same as x but with more info for those that need more details.
+	
+	sample syntax:	xx google.com
 
-xx - x with more details
+xxx -
+	will do what I have been doing for 2 year, and output the raw result without any "filtering".
+	
+	sample syntax:	xxx google.com
 
-xxx - x all out
+cx - 
+	x for CS (as requested by gigacave)
+	
+	sample syntax:	cx google.com
 
-cx - x for cs
+ct - 
+	tld checker
+	
+	sample syntax:	ct .com.au
 
-ct - tld checker from 
+ws - 
+	simplified "whois" command
 
-ws - whois 
+d - 
+	digs the "A MX SOA NS TXT" records from the Active Zone
 
-d - supa dig
+h - 
+	simplified "host" command
 
-h - host 
+p - 
+	simplified "ping" command
 
-p - ping
-
-c - clear
+c - 
+	simplified "clear" command
