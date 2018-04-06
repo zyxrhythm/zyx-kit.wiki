@@ -1,28 +1,28 @@
 Custom Commands:
 
 x -
-	Will do "whois" and "dig" on the domain and will filter & extract the registrar, name servers, status, expiration date (If present), and A and MX records from the current active name servers. 
+	Will do "whois" and "dig" on the domain and will filter from the output the registrar, name servers, status, expiration date (If present), and A and MX records from the current active name servers. 
 	
 	
 	sample syntax:	x google.com
 	
 xx -
-	Pretty much the same as x but with more info for those that needs more details.
+	Pretty much the same as x but with more info (and has more powerful data analytical functions)for those that needs more details. - [still in progress]
 	
 	sample syntax:	xx google.com
 
 xxx -
-	will do what I have been doing for 2 years, and output the raw result without any "filtering".
+	will whois the domain dig the A record, and do a whois on the A record, and output the raw result without any "filter".
 	
 	sample syntax:	xxx google.com
 
 cx - 
-	x for CS (as requested by gigacave)
+	x for CS x with the capability to find the correct whois server for a domain allowing the whois result to have more cs  info (as requested by gigacave).  - [still in progress]
 	
 	sample syntax:	cx google.com
 
 ct - 
-	tld checker
+	tld checker - check the whois server of a particular tld
 	
 	sample syntax:	ct .com.au
 
