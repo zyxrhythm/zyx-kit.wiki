@@ -11,11 +11,6 @@ xx -
 	
 	sample syntax:	xx google.com
 
-xxx -
-	will whois the domain dig the A record, and do a whois on the A record, and output the raw result without any "filter".
-	
-	sample syntax:	xxx google.com
-
 cx - 
 	x for CS x with the capability to find the correct whois server for a domain allowing the whois result to have more cs  info (as requested by gigacave).  - [still in progress]
 	
