@@ -1,6 +1,6 @@
 Custom Commands:
 
-**x -**
+x -
 	Will do "whois" and a "basic dig" on the domain, will then filter the registrar, name servers, domain status, domain expiration date (If present) from the raw "whois" output, will also retrieve the and A and MX records from the current active name server/s. 
 	
 	
