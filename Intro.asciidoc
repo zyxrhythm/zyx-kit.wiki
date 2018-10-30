@@ -1,37 +1,39 @@
 Custom Commands:
 
 x -
-	Will do "whois" and "dig" on the domain and will filter from the output the registrar, name servers, status, expiration date (If present), and A and MX records from the current active name servers. 
+	Will do "whois" and a "basic dig" on the domain and will filter from the output the registrar, name servers, status, expiration date (If present), and A and MX records from the current active authoritative name servers. 
 	
 	
 	sample syntax:	x google.com
-	
-xx -
-	Pretty much the same as x but with more info (and has more powerful data analytical functions)for those that needs more details. - [still in progress]
-	
-	sample syntax:	xx google.com
-
-cx - 
-	x for CS x with the capability to find the correct whois server for a domain allowing the whois result to have more cs  info (as requested by gigacave).  - [still in progress]
-	
-	sample syntax:	cx google.com
-
-ct - 
-	tld checker - check the whois server of a particular tld
-	
-	sample syntax:	ct .com.au
 
 ws - 
-	simplified "whois" command
+	a simplified "whois" command
+
+	sample syntax:	ws google.com
+	sample syntax:	ws 172.217.0.14
 
 d - 
-	digs the "A MX SOA NS TXT" records from the Active Zone
+	a simplified "dig" command that fetches the "A MX SOA NS & TXT" records from the current name server.
+
+	sample syntax:	d google.com
+
+i-
+	will do a "whois" on the I.P. Address and will output the Organization that owns the IP Address. 
+
+	sample syntax:	i 172.217.0.14
 
 h - 
-	simplified "host" command
+	a simplified "host" command
+
+	sample syntax:	h google.com
+	sample syntax:	h 172.217.0.14
 
 p - 
-	simplified "ping" command
+	a simplified "ping" command
+
+	sample syntax:	p google.com
 
 c - 
-	simplified "clear" command
+	a simplified double "clear" command (~:$clear && clear)
+
+	sample syntax:	c
