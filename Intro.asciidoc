@@ -1,7 +1,9 @@
 Custom Commands:
 
 x -
-	Will do "whois" and a "basic dig" on the domain and will filter from the output the registrar, name servers, status, expiration date (If present), and A and MX records from the current active authoritative name servers. 
+	Will do "whois" and a "basic dig" on the domain and will filter the registrar, name servers, status, expiration 
+        date (If present) from the raw "whois" output, and A and MX records from the current active authoritative name 
+        servers. 
 	
 	
 	sample syntax:	x google.com
