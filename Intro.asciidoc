@@ -1,39 +1,64 @@
 Custom Commands:
 
 x -
-	Will do "whois" and a "basic dig" on the domain, will then filter the registrar, name servers, domain status, domain expiration date (If present) from the raw "whois" output, will also retrieve the and A and MX records from the current active name server/s. 
-	
+	Will whois a domain, will then filter the registrar, name servers, domain status, 
+        domain expiration date (If present) from the raw "whois" output. 
+        Will also retrieve the and A and MX records from the current name server/s 
+        get the IP address of the mx hostnames and will display the Organization that owns the IP address.  
 	
 	sample syntax:	x google.com
 
+xx- 
+       Will get the reseller information of the domain (If the domain is from a reseller) 
+       it will also fetch the registrant Info , the Admin info , the Tech info under a domain
+
+       sample syntax: xx google.com
+
+d - 
+	A simplified "dig" command that fetches the "A MX SOA NS & TXT" records from the current name server.
+
+	sample syntax:	d google.com
+
+s -     
+        A simple SSL checker for a domain /sub domain
+        will display the Issuer of the certificate the subject of the certificate 
+        the IP address of the host and the expiration date of the certificate.
+
+        sample syntax: s google.com
+
+
+
 ws - 
-	a simplified "whois" command
+	A simplified "whois" command
 
 	sample syntax:	ws google.com
 	sample syntax:	ws 172.217.0.14
 
-d - 
-	a simplified "dig" command that fetches the "A MX SOA NS & TXT" records from the current name server.
-
-	sample syntax:	d google.com
 
 i-
-	will do a "whois" on the I.P. Address and will output the Organization that owns the IP Address. 
+	Will do a "whois" on the I.P. Address and will output the Organization that owns the IP Address 
+         and from what country the Organization is. 
 
 	sample syntax:	i 172.217.0.14
 
-h - 
-	a simplified "host" command
+
+
+h -    
+	A simplified "host" command
 
 	sample syntax:	h google.com
 	sample syntax:	h 172.217.0.14
 
+
+
 p - 
-	a simplified "ping" command
+	A simplified "ping" command
 
 	sample syntax:	p google.com
 
+
+
 c - 
-	a simplified double "clear" command (~:$clear && clear)
+	A simplified double "clear" command (~:$clear && clear)
 
 	sample syntax:	c
