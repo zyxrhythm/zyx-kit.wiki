@@ -1,64 +1,26 @@
 Custom Commands:
 
 x -
-	Will whois a domain, will then filter the registrar, name servers, domain status, 
-        domain expiration date (If present) from the raw "whois" output. 
-        Will also retrieve the and A and MX records from the current name server/s 
-        get the IP address of the mx hostnames and will display the Organization that owns the IP address.  
-	
-	sample syntax:	x google.com
+special domain check tool -
+        for quick check simply type:
+        z thedomain.tld
 
-xx- 
-       Will get the reseller information of the domain (If the domain is from a reseller) 
-       it will also fetch the registrant Info , the Admin info , the Tech info under a domain
-
-       sample syntax: xx google.com
-
-d - 
-	A simplified "dig" command that fetches the "A MX SOA NS & TXT" records from the current name server.
-
-	sample syntax:	d google.com
-
-s -     
-        A simple SSL checker for a domain /sub domain
-        will display the Issuer of the certificate the subject of the certificate 
-        the IP address of the host and the expiration date of the certificate.
-
-        sample syntax: s google.com
+        for a full check simply type:
+        z thedomain.tld -f
 
 
-
-ws - 
-	A simplified "whois" command
-
-	sample syntax:	ws google.com
-	sample syntax:	ws 172.217.0.14
-
-
-i-
-	Will do a "whois" on the I.P. Address and will output the Organization that owns the IP Address 
-         and from what country the Organization is. 
-
-	sample syntax:	i 172.217.0.14
-
-
-
-h -    
-	A simplified "host" command
-
-	sample syntax:	h google.com
-	sample syntax:	h 172.217.0.14
-
-
-
-p - 
-	A simplified "ping" command
-
-	sample syntax:	p google.com
-
-
-
-c - 
-	A simplified double "clear" command (~:$clear && clear)
-
-	sample syntax:	c
+d    = is now a shortcut/alias for the 'dig' command
+       (Use it as you use the actual dig command)
+ 
+ws   = is now a shortcut/alias for the  'whois' command
+       (Use it as you use the actual whois command)
+ 
+h    = is now a shortcut/alias for the  'host' command
+       (Use it as you use the actual host  command)
+ 
+p    = is now a shortcut/alias for the  'ping' command
+       (Use it as you use the actual ping  command)
+ 
+c    = ultimate clear screen
+ 
+ds   = dig SOA NS MX A TXT SPF SRV records from the current name servers.
