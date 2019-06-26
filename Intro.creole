@@ -1,14 +1,12 @@
 Custom Commands:
 
-x -
-special domain check tool -
+x    = special domain check tool - 
         for quick check simply type:
-        z thedomain.tld
-
+        z thedomain.tld 
+        
         for a full check simply type:
         z thedomain.tld -f
-
-
+        
 d    = is now a shortcut/alias for the 'dig' command
        (Use it as you use the actual dig command)
  
