@@ -1,9 +1,8 @@
 Basically this repo is an "Auto Login for Kitty with a bit of extra seasoning!"
 
-The cmd script on this repo will log you in on your linux host automatically.
+The cmd script on this repo will log you in on your Linux host automatically.
 
-
-
+If you search the internet, ssh auto login can be accomplished in a lot of ways, lets just say this my take on it.
 
 
 
