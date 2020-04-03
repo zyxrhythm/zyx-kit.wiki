@@ -1,6 +1,6 @@
 Basically this repo is an "Auto Login for Kitty with a bit of extra seasoning!"
 
-The cmd script on this repo will log you in your linux host automatically.
+The cmd script on this repo will log you in on your linux host automatically.
 
 
 
