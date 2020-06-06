@@ -64,4 +64,4 @@ A shortcut/alias for the  'host' command (Use it as you use the actual host  com
 Tool #7: the 'p' command 
 A shortcut/alias for the  'ping' command(Use it as you use the actual ping  command).
 
-======================================================================
+====================================
