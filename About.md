@@ -16,43 +16,52 @@ PS:
 Tool #1: the 'z' command 
 This is a special domain check tool, the tool is basically the command line version of the 'dip.zyx' script from my other repo https://github.com/zyxrhythm/zyxw.
 
-        to perform a simple domain check, the syntax is as follows:
+        To perform a simple domain check, the syntax is as follows:
 
-        `z github.com`
+        z github.com
 
-        for full domain check:
+        For full domain check:
 
-        `z github.com -f`
-
+        z github.com -f
 
 
 
 Tool #2: the 'perm' command 
 This command is basically a script orbiting the command " stat -c "%x %x" ". The command shows files and folders permission on 'octal number' format. 
 
-You can use it by simply typing perm and hit enter or you can type perm followed by the path to the file/ directory. You can also use 'perm -h' to add hidden files/folders that starts with '.' on the results. And suing '-x' as parameter then specify the path to the 
+You can use it by simply typing 'perm' followed by the path to the file/directory. Typing 'perm -h' adds hidden files/folders that starts with '.' on the results. And 'perm -x' shall include the owner of the file/folder in the result. If you do not include a path to file/folder the command will be executed on your current working directory.
         
         sample syntax is as follows:
-        `perm /path/to/dirorfile`
-        `perm -h /path/to/dirorfile`
-        `perm -x /path/to/dirorfile`
+
+        perm /path/to/dirorfile
+        perm -h /path/to/dir
+        perm -x /path/to/dirorfile
+        
 
 
-
-
-
-d     = is a shortcut/alias for the 'dig' command
-        (Use it as you use the actual dig command)
-
-ws    = is a shortcut/alias for the  'whois' command
-       (Use it as you use the actual whois command)
-
-h     = is a shortcut/alias for the  'host' command
-       (Use it as you use the actual host  command)
-
-p     = is a shortcut/alias for the  'ping' command
-        (Use it as you use the actual ping  command)
-
+Tool #3: the 'c' command 
 c     = ultimate clear screen
+
+
+Tool #4: the 'd' command 
+A shortcut/alias for the 'dig' command (Use it as you use the actual dig command).
+
+
+
+
+Tool #5: the 'ws' command 
+A shortcut/alias for the  'whois' command (Use it as you use the actual whois command).
+
+
+
+
+Tool #6: the 'h' command 
+A shortcut/alias for the  'host' command (Use it as you use the actual host  command).
+
+
+
+
+Tool #7: the 'p' command 
+A shortcut/alias for the  'ping' command(Use it as you use the actual ping  command).
 
 ======================================================================
