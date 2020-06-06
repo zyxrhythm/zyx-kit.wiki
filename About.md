@@ -40,7 +40,7 @@ You can use it by simply typing 'perm' followed by the path to the file/director
 
 
 Tool #3: the 'c' command 
-c     = ultimate clear screen
+Ultimate clear screen ;)
 
 
 Tool #4: the 'd' command 
