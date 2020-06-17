@@ -39,7 +39,7 @@ You can use it by simply typing 'prm' followed by the path to the file/directory
         
 
 
-Tool #4: the 'fprm' command
+Tool #3: the 'fprm' command
 
 Fix permissions of files and folders
 
@@ -64,6 +64,7 @@ $3 = recursive switch
 
 Tool #4: the 'c' command 
 Ultimate clear screen ;)
+
 
 
 Tool #5: the 'd' command 
