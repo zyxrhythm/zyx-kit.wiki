@@ -26,42 +26,65 @@ This is a special domain check tool, the tool is basically the command line vers
 
 
 
-Tool #2: the 'perm' command 
-This command is basically a script orbiting the command " stat -c "%x %x" ". The command shows files and folders permission on 'octal number' format. 
+Tool #2: the 'prm' command
+This script is basically orbiting the 'stat' command. The script shows files and folders permission on 'octal number' format.
 
-You can use it by simply typing 'perm' followed by the path to the file/directory. Typing 'perm -h' adds hidden files/folders that starts with '.' on the results. And 'perm -x' shall include the owner of the file/folder in the result. If you do not include a path to file/folder the command will be executed on your current working directory.
+You can use it by simply typing 'prm' followed by the path to the file/directory. Typing 'prm -h' adds hidden files/folders that starts with '.' on the results. And 'prm -x' shall include the owner of the file/folder in the result. If you do not include a path to file/folder the script will be executed on your current working directory.
+
+    sample syntax is as follows:
+
+    prm /path/to/dirorfile
+    prm -h /path/to/dir
+    prm -x /path/to/dirorfile
         
-        sample syntax is as follows:
-
-        perm /path/to/dirorfile
-        perm -h /path/to/dir
-        perm -x /path/to/dirorfile
-        
 
 
-Tool #3: the 'c' command 
+Tool #4: the 'fprm' command
+
+Fix permissions of files and folders
+
+This script is based on the following blog: 
+https://odd.blog/2013/11/05/fix-file-644-directory-775-permissions-linux-easily/
+
+$1 = directory permission 
+     if blank, default value: 755 
+     use 'x' to prevent the script from modifying directory permissions
+	 
+$2 = file permission
+     if blank, default value: 644, 
+     use x to to prevent the script from modifying file permissions.
+	 
+$3 = recursive switch
+     if 'r' is added as 3rd parameter the script will do a recursive file and dir perm fix on the current dir, 
+     if a valid directtory is used as 3rd parameter, the script will update permissions on that directory.
+     if left blank the script will do a non-recursive file and dir perm fix on the current dir
+
+
+
+
+Tool #4: the 'c' command 
 Ultimate clear screen ;)
 
 
-Tool #4: the 'd' command 
+Tool #5: the 'd' command 
 A shortcut/alias for the 'dig' command (Use it as you use the actual dig command).
 
 
 
 
-Tool #5: the 'ws' command 
+Tool #6: the 'ws' command 
 A shortcut/alias for the  'whois' command (Use it as you use the actual whois command).
 
 
 
 
-Tool #6: the 'h' command 
+Tool #7: the 'h' command 
 A shortcut/alias for the  'host' command (Use it as you use the actual host  command).
 
 
 
 
-Tool #7: the 'p' command 
+Tool #8: the 'p' command 
 A shortcut/alias for the  'ping' command(Use it as you use the actual ping  command).
 
 ====================================
